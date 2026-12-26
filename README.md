@@ -1,11 +1,6 @@
 
 <div align="center">
-<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=taha8809&label=Profile%20Views&color=7B2CF5&style=for-the-badge" alt="Profile Views"/>
-
-</div>
-<br>
 ### 📥 Download APK
 
 <a href="https://myket.ir/app/com.tahataj.melodyland">
